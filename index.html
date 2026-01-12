@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Flower Growth Animation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container"></div>
+    <div class="controls-wrapper">
+        <div class="hue-selector">
+            <input type="range" id="hueSlider" min="0" max="1" step="0.005" value="0">
+        </div>
+        <div class="style-selector">
+            <div class="style-item active" data-type="lotus" title="荷花">
+                <svg viewBox="0 0 100 100">
+                    <path d="M50 10 Q70 40 50 90 Q30 40 50 10" fill="#ffb7c5" />
+                    <path d="M50 30 Q85 50 50 90 Q15 50 50 30" fill="#f48fb1" />
+                </svg>
+            </div>
+            <div class="style-item" data-type="chrysanthemum" title="菊花">
+                <svg viewBox="0 0 100 100">
+                    <g fill="none" stroke="#f48fb1" stroke-width="3">
+                        <line x1="50" y1="50" x2="50" y2="20" />
+                        <line x1="50" y1="50" x2="71" y2="29" />
+                        <line x1="50" y1="50" x2="80" y2="50" />
+                        <line x1="50" y1="50" x2="71" y2="71" />
+                        <line x1="50" y1="50" x2="50" y2="80" />
+                        <line x1="50" y1="50" x2="29" y2="71" />
+                        <line x1="50" y1="50" x2="20" y2="50" />
+                        <line x1="50" y1="50" x2="29" y2="29" />
+                    </g>
+                    <circle cx="50" cy="50" r="8" fill="#ec407a" />
+                </svg>
+            </div>
+            <div class="style-item" data-type="cherry" title="樱花">
+                <svg viewBox="0 0 100 100">
+                    <path d="M50 85 Q25 70 20 45 Q20 20 40 20 L50 35 L60 20 Q80 20 80 45 Q75 70 50 85" fill="#f48fb1" stroke="#ad1457" stroke-width="2.5" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+                "lil-gui": "https://cdn.jsdelivr.net/npm/lil-gui@0.19/+esm"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

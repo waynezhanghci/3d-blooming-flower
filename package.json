@@ -1,0 +1,35 @@
+{
+  "name": "3d-flower-animation",
+  "version": "1.0.0",
+  "description": "Interactive 3D flower blooming animation with Three.js",
+  "main": "main.js",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "dev": "live-server ."
+  },
+  "keywords": [
+    "three.js",
+    "webgl",
+    "3d",
+    "animation",
+    "flower",
+    "shader",
+    "interactive"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/3d-flower-animation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/3d-flower-animation/issues"
+  },
+  "homepage": "https://github.com/yourusername/3d-flower-animation#readme"
+}
